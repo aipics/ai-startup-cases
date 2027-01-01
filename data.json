@@ -1,0 +1,803 @@
+{
+ "generated_at": "2027-01-01",
+ "site": "https://cases.sigclab.com",
+ "cases": [
+  {
+   "name": "SoundBoost",
+   "slug": "soundboost",
+   "date": "2026-12-12",
+   "title": "一个人做 AI 母带工具 SoundBoost，拆掉注册墙后月入 4.5 万美元",
+   "one_liner": "用大白话指挥的 AI 母带处理工具，卖给独立音乐人，把 demo 做成能正式发行的成品",
+   "category": "内容创作",
+   "founder": "Berkan Cesur",
+   "team_size": 1,
+   "pricing": "Pro 4.99 美元/月；Unlimited 16 美元/月（年付 48 美元）不限次；Unlimited Plus 24 美元/月（年付 72 美元）",
+   "revenue_monthly_usd": 37100,
+   "revenue_label": "MRR 约 3.71 万美元（TrustMRR 12 月 1 日同步，近 30 天实收约 6.05 万美元）；创始人自述近 30 天约 4.6 万美元、MRR 接近 3.8 万美元",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 接 Stripe 和 RevenueCat 支付数据核验，创始人访谈自述量级与之对得上",
+   "subscribers": 3100,
+   "acquisition": [
+    "SEO（免费分轨工具页排 Google 前一二名）",
+    "Meta 广告",
+    "苹果搜索广告"
+   ],
+   "replicability": 3,
+   "replicability_note": "拆墙与免费工具的打法可抄，但母带效果与音乐人信任需要真懂行、熬时间",
+   "moat": "口碑与搜索排名，加上创始人比谁都懂音乐人想要什么听感",
+   "risks": [
+    "LANDR 等老玩家在位，大平台把母带做进自有产品会挤压单人工具",
+    "免费分轨每天约 8000 次的算力与视频生成模型接口成本持续烧钱"
+   ],
+   "lessons": [
+    "拆掉注册墙：陌生人先免费听到效果，付费墙只放在下载高清成品那一刻，转化率自述从 4% 涨到 17%",
+    "用高搜索量的免费工具（免费分轨）拉人建立信任，三分之一付费用户最初来自免费页",
+    "沿付费用户工作流往下卖第二个产品（AI 音乐视频），老用户是最便宜的获客渠道"
+   ],
+   "website": "https://soundboost.ai",
+   "sources": []
+  },
+  {
+   "name": "CreativeClaw",
+   "slug": "creativeclaw",
+   "date": "2026-12-13",
+   "title": "一个人零广告费，靠给 Claude 装个插件月入 10 万美元：CreativeClaw 的 AI 创业打法",
+   "one_liner": "把几十个顶级 AI 模型打包成 MCP 插件塞进 Claude/ChatGPT 对话里，卖给创作者和小团队做图片、视频、配音、字幕一条龙",
+   "category": "内容创作",
+   "founder": "Itay Dressler",
+   "team_size": 1,
+   "pricing": "无订阅，10 美元买 1000 积分、永不过期按量扣；团队版 100 美元积分包最多 20 人共享、不收席位费；新用户送 100 免费积分不用绑卡",
+   "revenue_monthly_usd": 100636,
+   "revenue_label": "近 30 天收入 100,636 美元（2026 年 12 月 1 日快照，累计 316,155 美元；订阅 MRR 仅约 1.45 万美元，八成半以上来自一次性积分包复购）",
+   "revenue_type": "月收入",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 直连支付平台 Polar 的流水核验，不是创始人自报；为积分销售毛流水，未扣上游模型推理费",
+   "subscribers": null,
+   "acquisition": [
+    "Claude/ChatGPT 官方插件商店",
+    "GEO（585 个给 AI 搜索引擎看的页面与 llms.txt）",
+    "零广告"
+   ],
+   "replicability": 4,
+   "replicability_note": "聚合编排不自研模型、冷启动成本低，但窗口依赖头部助手的功能缺口与插件规则",
+   "moat": "开在用户已待着的对话里、卖不用切换窗口，叠加插件商店曝光与 GEO 页面资产",
+   "risks": [
+    "Anthropic/OpenAI 把多模型生成做成原生功能或收紧插件曝光分成，流量可能一夜蒸发",
+    "上游模型成本与排队不受控，毛利率远低于纯软件 SaaS",
+    "换脸、克隆声音的合规与版权风险；一人运营客服已成瓶颈"
+   ],
+   "lessons": [
+    "寄生在头部 AI 助手上补它没有的能力，插件商店就是免费的首页和收银台",
+    "用量忽高忽低的场景用小额积分包、永不过期代替订阅，复购靠真实消耗",
+    "团队不收席位费，直接打对手定价最痛的地方",
+    "为 AI 搜索引擎批量做案例页、测评页、长尾问答页和 llms.txt"
+   ],
+   "website": "https://creativeclaw.co",
+   "sources": []
+  },
+  {
+   "name": "Stencil AI",
+   "slug": "stencil-ai",
+   "date": "2026-12-14",
+   "title": "1800个纹身师每月掏29美元：Stencil AI 只做描图这一件事，月入5万美元",
+   "one_liner": "把客人参考图 30–60 秒变成可直接转印到皮肤上的线稿，卖给纹身师替代手工描图",
+   "category": "垂直行业",
+   "founder": "Simon Turkovič",
+   "team_size": 1,
+   "pricing": "无免费版无试用；Hobby 14 美元/月，Pro 29 美元/月，Studio 69 美元/月起；首单 30 天退款保证",
+   "revenue_monthly_usd": 48800,
+   "revenue_label": "月经常性收入 4.88 万美元（2026 年累计收入 53.7 万美元，9 月单月最高约 6.37 万美元后横盘）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 直连支付后台核验；官网自述 5000 多名付费纹身师口径更大，本文只认核验的约 1800 个活跃订阅",
+   "subscribers": 1800,
+   "acquisition": [
+    "Facebook 自然流量短视频（67 条播放破 10 万）",
+    "TikTok/YouTube Shorts/Instagram 短视频",
+    "Meta 广告试过、获客成本涨到 70–100 美元后放弃"
+   ],
+   "replicability": 3,
+   "replicability_note": "钻进具体工种找重复工序的方法可抄，但线稿质量判断靠行内手艺把关",
+   "moat": "父亲三十年纹身手艺把关与创始人对线条质量的判断，抄不走",
+   "risks": [
+    "纹身师盘子有限，收入自 7 月起横盘五个月，天花板隐约可见",
+    "核心生成押在 Google 图像模型上，涨价或改规则无备胎",
+    "应用商店审核与政策风险（被苹果拒过约 5 次）"
+   ],
+   "lessons": [
+    "找工种里每周重复、又烦又慢、好坏一眼可判的工序，按生产工具定价（单价是消费级应用五到十倍）",
+    "先用现成模型验证需求，别先自研模型；自训五个月跑不通、换现成模型 14 天过线",
+    "第一天就收费：模糊预览加硬付费墙，别拿免费版喂 AI 调用账单",
+    "短视频拍真实的手和真实结果（照片进、线稿出、纹到皮肤），不拍界面演示"
+   ],
+   "website": "https://www.stencilai.app",
+   "sources": []
+  },
+  {
+   "name": "Audn.AI",
+   "slug": "audn-ai",
+   "date": "2026-12-15",
+   "title": "100个客户撑起月入4.6万美元：Audn.AI靠给AI找茬赚钱",
+   "one_liner": "派 AI 伦理黑客 7×24 攻击企业的 AI 智能体并复测修复，卖给把智能体推向真实用户与数据的产品团队和托管安全服务商",
+   "category": "垂直行业",
+   "founder": "Ozgur Ozkan",
+   "team_size": 3,
+   "pricing": "旗舰进攻模型 WARLOCK 999 美元/月不限 token；另有 179、79、20 美元/月档位，扫描服务当前 99 美元/次，企业版按年签按并发智能体计费",
+   "revenue_monthly_usd": 46100,
+   "revenue_label": "月经常性收入 4.61 万美元（近 30 天收入约 5.35 万美元含大额一次性付款，累计约 17.5 万美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 对 Stripe 支付数据验证（2026 年 12 月 14 日核查），经 The AI Receipts 复核；团队与轨迹数据等为官网说法未逐一核实",
+   "subscribers": 100,
+   "acquisition": [
+    "Product Hunt",
+    "Hacker News 发布安全研究模型",
+    "官网内容（《CISO 手册》）"
+   ],
+   "replicability": 2,
+   "replicability_note": "思路可借（给新系统做行为测试），但进攻性安全专业门槛与法律平台风险高",
+   "moat": "攻击轨迹与复测记录越攒越厚，叠加把发现映射到 OWASP/NIST/EU AI 法案等合规框架",
+   "risks": [
+    "无限制模型被滥用可能招致平台下架、支付通道与监管风险",
+    "贴着进攻性安全走，授权范围与身份核验一旦失守后果严重"
+   ],
+   "lessons": [
+    "卖新技术上线后冒出的新麻烦：智能体越普及，证明它不会闯祸越值钱",
+    "定价对标外部红队驻场而非玩具，包月不限量拿掉按量付费的心疼",
+    "钱收在证明能打穿、再证明已补好的复测闭环上，不卖可能有风险的清单",
+    "前 7 个月月入不到 1400 美元也要忍住，等市场把需求推到付钱那一步"
+   ],
+   "website": "https://audn.ai/",
+   "sources": [
+    "https://blog.audn.ai/posts/embodied-ai-security"
+   ]
+  },
+  {
+   "name": "PocketDPE",
+   "slug": "pocketdpe",
+   "date": "2026-12-16",
+   "title": "300个飞行学员撑起月入1.3万美元：PocketDPE只陪练一门口试",
+   "one_liner": "AI 扮 FAA 考官陪飞行学员开口练 checkride 口试、含糊就追问，卖给临考的私照/仪表/商照学员",
+   "category": "教育学习",
+   "founder": "London Moren",
+   "team_size": 1,
+   "pricing": "周付 19.99 美元、月付 39.99 美元、年付 129.99 美元带 7 天免费试用；闪卡免费，AI 陪练收费",
+   "revenue_monthly_usd": 7300,
+   "revenue_label": "MRR 约 7,300 美元（11 月实收 13,016 美元、近 30 天实收约 1.16 万美元，年付一次到账使实收高于 MRR；累计约 3.1 万美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 直读 RevenueCat 支付记录（12 月 15 日同步）；84% 利润率为创始人自填未经核实",
+   "subscribers": 300,
+   "acquisition": [
+    "未公开；可见设计为 App Store 上架、17 页免费口试学习指南、免费闪卡"
+   ],
+   "replicability": 4,
+   "replicability_note": "高风险+口头环节+大纲公开的考试形状可迁移到护理、法律、语言口语等，但题目深度要做得像真考官",
+   "moat": "按 FAA 公开标准 ACS 出题判分的领域深度与三位考官人设，做不像用户就去用免费聊天机器人",
+   "risks": [
+    "飞行学员盘子小、竞品已入场，市场天花板就在那里",
+    "语音会话模型成本高，开发者自述最活跃学员身上是亏钱的",
+    "AI 会出错且非 FAA 批准培训，须声明不能替代教员"
+   ],
+   "lessons": [
+    "挑高风险、有口头/实操环节、大纲公开的考试，官方大纲等于替你写好需求文档",
+    "按考试节奏定价：给临考人群留周付冲刺档，把今晚就能练卖贵一点",
+    "免费层给真东西（闪卡、学习指南）建立信任，收费层卖被追问的紧张感",
+    "语音陪练定价要给重度用户留边际，必要时给无限畅练设上限"
+   ],
+   "website": "https://pocketdpe.org/",
+   "sources": []
+  },
+  {
+   "name": "GETebook.ai",
+   "slug": "getebook-ai",
+   "date": "2026-12-17",
+   "title": "不会写代码，熬了11个月才爆发：GETebook.ai靠AI电子书单月做到4.7万美元",
+   "one_liner": "输入想法生成排版好、可直接上架 KDP/Etsy 卖钱的电子书文件，卖给想靠电子书多一份收入的人",
+   "category": "内容创作",
+   "founder": "Bogdan Dragomir",
+   "team_size": null,
+   "pricing": "单本 19 美元买断；Pro 积分制 29–99 美元/月；大纲和第一章免费预览、下载收费",
+   "revenue_monthly_usd": 13400,
+   "revenue_label": "MRR 1.34 万美元（近 30 天实收约 2.95 万美元，大头是积分包与加购；2026 年 8–9 月单月峰值约 4.76–4.77 万美元，累计约 19.9 万美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 直接读 Stripe 账户验证（12 月 16 日数据），创始人公开的 8 月账单与验证数据吻合；付费客户与注册数等为创始人自述未核对",
+   "subscribers": 280,
+   "acquisition": [
+    "Meta 广告（测 100 多个素材、预算纪律爬坡）",
+    "分人群落地页话术测试"
+   ],
+   "replicability": 3,
+   "replicability_note": "工具一周能做出来，但广告素材与漏斗机器要磨一年，且创始人本职就是营销公司",
+   "moat": "先手工卖过电子书、知道谁会付钱，叠加广告素材测试与结账加购/弃单追回的漏斗系统",
+   "risks": [
+    "高度依赖 Meta 广告，广告单价一涨利润率自述从 65% 掉到 30%–35%",
+    "大头收入不是订阅，要靠不断买新流量续命",
+    "KDP 要求申报 AI 生成内容，纯 AI 文本版权保护薄"
+   ],
+   "lessons": [
+    "先手工把一件事做一遍卖一次，摸清最烦的那步再用 AI 做成工具",
+    "卖结果不卖功能：卖能去 KDP 上架的书和多一份收入，不卖 AI 写作",
+    "整本免费预览、下载带走才收费，挡住薅免费额度的羊毛党",
+    "订阅只是底座，积分包、加购、配套指南和弃单邮件把客户价值拉高才敢放量广告"
+   ],
+   "website": "https://getebook.ai/",
+   "sources": []
+  },
+  {
+   "name": "CallCloud",
+   "slug": "callcloud",
+   "date": "2026-12-18",
+   "title": "250个订阅撑起月入4.1万美元：CallCloud一个人用AI冲刺4个月，零广告费拿下销售团队",
+   "one_liner": "浏览器里五线并行拨号、谁先接听立刻接通销售并自动录音转写同步 CRM，卖给每天打几百通外呼的小销售团队",
+   "category": "AI客服与获客",
+   "founder": "Richard Tattory",
+   "team_size": 1,
+   "pricing": "单线版 60 美元/席位/月，五线并行版 125 美元/席位/月含美加不限量通话，CallCloud+ 附加包再加 40 美元；无最低席位，3 个工作日免费试用",
+   "revenue_monthly_usd": 41200,
+   "revenue_label": "MRR 41,200 美元（近 30 天实收 27,700 美元，低于 MRR 原因核验方未解释清楚；累计约 30.4 万美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR 经 Stripe 核验的支付数据（2026 年 12 月 17 日同步）；ARR 与试用转化率等为创始人自述无第三方审计",
+   "subscribers": 250,
+   "acquisition": [
+    "AI 搜索/GEO（优化在 AI 回答里的排名与竞品对比页）",
+    "LinkedIn",
+    "零广告"
+   ],
+   "replicability": 2,
+   "replicability_note": "并行拨号一次冲刺可上线，但四年攒下的付费用户群、自建语音网络与 CRM 对接补不上",
+   "moat": "老插件攒下的付费销售用户群、自建语音网络和十几个 CRM 对接组成的运营地基",
+   "risks": [
+    "电信成本随通话量涨，号码被标记骚扰与电话营销合规风险",
+    "大厂一旦公开降价或放开小团队购买资格，价格武器失效",
+    "利润率从未公开，收入不等于到手的钱"
+   ],
+   "lessons": [
+    "先卖给已经在花钱的人：把在用付费工具的一环用 AI 做得可测量地更快",
+    "公开定价、无最低席位，捡大厂拒之门外的小团队",
+    "获客换代到 AI 搜索：结构化的价格与竞品对比内容最容易被 AI 引用",
+    "AI 放在替用户省时间的环节（转写、摘要、简报、自动同步），不把 AI 本身当产品卖"
+   ],
+   "website": "https://www.callcloud.app",
+   "sources": []
+  },
+  {
+   "name": "AudioPen",
+   "slug": "audiopen",
+   "date": "2026-12-19",
+   "title": "不会写代码，12小时上线：AudioPen靠把碎碎念改成稿子，月入近2万美元",
+   "one_liner": "把口述碎碎念用Whisper转录再用大模型改写成可直接发布的稿子，卖给需要快速产出文章、邮件和笔记的人",
+   "category": "效率办公",
+   "founder": "Louis Pereira",
+   "team_size": 1,
+   "pricing": "免费版限录3分钟；Prime版3个月33美元、1年99美元、2年159美元，全部预付、无月付、不自动续费",
+   "revenue_monthly_usd": 15000,
+   "revenue_label": "月收入1.5万到2万美元",
+   "revenue_type": "月收入",
+   "verification": "创始人自述",
+   "verification_note": "2026年2月Indie Hackers访谈与2024年5月Starter Story访谈中创始人自述，文中明确无支付平台独立核验",
+   "subscribers": null,
+   "acquisition": [
+    "口碑传播",
+    "联盟分销",
+    "Product Hunt",
+    "X/Twitter",
+    "用户更新邮件",
+    "零广告"
+   ],
+   "replicability": 3,
+   "replicability_note": "无代码拼装本身极易复制，但2023年3月大模型接口刚开放的时机窗口已关，巨头原生听写在逼近",
+   "moat": "跨设备、自定义改写风格和老用户习惯，文中自评护城河不算厚",
+   "risks": [
+    "苹果、谷歌、OpenAI在原生语音备忘录里加改写按钮即可压缩其价值",
+    "护城河薄，靠老用户习惯维持",
+    "Whisper与大模型接口费随用量增长"
+   ],
+   "lessons": [
+    "一周做4个小实验，哪个有人付费就死磕哪个，不押注想了半年的大想法",
+    "第一天就挂收款链接，先卖粗糙的终身版验证付费、救现金流，再补订阅体系",
+    "免费额度卡在成本项上（录音时长），只卖年付筛掉来来去去的用户、降低客服负担"
+   ],
+   "website": "https://audiopen.ai",
+   "sources": [
+    "https://audiopen.ai"
+   ]
+  },
+  {
+   "name": "Heyron",
+   "slug": "heyron",
+   "date": "2026-12-20",
+   "title": "给AI 100美元让它自己赚钱：不会写代码的他，10个月做到32万美元",
+   "one_liner": "替不会部署的人托管开源AI Agent（OpenClaw/Hermes），每人一台专属云电脑，在Telegram等聊天软件里发消息就能用",
+   "category": "AI工具",
+   "founder": "Robby Houston",
+   "team_size": 1,
+   "pricing": "新会员每月49美元一口价，含每月15美元AI用量额度，超量买10/25/50美元补充包；早期会员保留29美元/月",
+   "revenue_monthly_usd": 15000,
+   "revenue_label": "当前MRR约1.5万美元（累计收入328,355美元，峰值月62,946美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR直接读取其Stripe账户数据，利润率80%为创始人自填、成本侧未公开不算验证",
+   "subscribers": 518,
+   "acquisition": [
+    "TikTok视频记录实验",
+    "评论区需求挖掘",
+    "10美元定金预售",
+    "零广告"
+   ],
+   "replicability": 3,
+   "replicability_note": "给热门开源工具做托管加用量封顶的结构可抄，但百万播放的个人流量和故事本身难复制",
+   "moat": "无独占技术，后期靠打包创业者社区和课程往里加人和方法",
+   "risks": [
+    "4月峰值后收入连跌7个月，10月比峰值低约71%",
+    "托管OpenClaw的同类服务越来越多",
+    "Agent软件免费、模型是别家的，手里没有独占的东西"
+   ],
+   "lessons": [
+    "先有分发再有产品：评论区200句「我也想要一个Ron」就是最便宜的需求验证",
+    "10美元定金预售让用户用钱包投票，617人付定金、270人转付费会员后再正式做产品",
+    "热门开源工具人人想用、人人装不好时，做托管、定固定月价、把模型用量封顶在售价之下"
+   ],
+   "website": "https://heyron.ai",
+   "sources": [
+    "https://heyron.ai"
+   ]
+  },
+  {
+   "name": "BlogToPin",
+   "slug": "blogtopin",
+   "date": "2026-12-21",
+   "title": "失败一年半后月入1.5万美元：BlogToPin只替网站自动发Pinterest图",
+   "one_liner": "把博客、网店的已有页面批量变成Pinterest图片并自动排期发布，卖给靠Pinterest引流的博主和网店卖家",
+   "category": "内容创作",
+   "founder": null,
+   "team_size": 1,
+   "pricing": "月付39/79/179美元三档，年付折合每月25/50/125美元，按每日发图量和AI做图额度分档，不限账号数和网站数",
+   "revenue_monthly_usd": 15000,
+   "revenue_label": "每月订阅收入约1.5万美元",
+   "revenue_type": "月收入",
+   "verification": "创始人自述",
+   "verification_note": "创始人访谈自述月收约1.5万美元、活跃订阅400多，无支付平台核验",
+   "subscribers": 400,
+   "acquisition": [
+    "SEO（约一半客户）",
+    "终身30%推荐分成",
+    "YouTube搜索型视频",
+    "Reddit回帖",
+    "联系垂类博主"
+   ],
+   "replicability": 4,
+   "replicability_note": "只做单一平台的窄工具、技术门槛不高，难在先亲手干一遍苦活并长期磨垂类细节",
+   "moat": "先发、SEO位置和对Pinterest垂类细节（批量做图、错开发布、删差图、防封号节奏）的理解",
+   "risks": [
+    "高度依赖Pinterest一个平台，改算法或收紧自动化直接冲击收入",
+    "每月流失率10%到15%，每月须新补约2000美元订阅才不掉收入",
+    "Tailwind等老牌排期工具在补自动做图能力，AI做图成本与质量是长期账"
+   ],
+   "lessons": [
+    "先成为用户再成为卖家：先把自己的博客做到月入500美元，在亲手做图的烦躁里找到生意",
+    "窄比宽值钱：只做Pinterest一个平台，把细节做深，通用工具解决不了的痛点才是卖点",
+    "选题先看流失：需求是用户每月回来还是用完就走，决定生意有没有复利；付费前先让用户预览成品"
+   ],
+   "website": "https://www.blogtopin.com",
+   "sources": [
+    "https://www.blogtopin.com"
+   ]
+  },
+  {
+   "name": "Studizy",
+   "slug": "studizy",
+   "date": "2026-12-22",
+   "title": "2070个学生每月付5美元：Studizy只把课件变复习卡，月入1.1万美元，暑假却跌到4700",
+   "one_liner": "把学生上传的课件、幻灯片和手写笔记加工成结构化复习卡，并衍生测验题、音频和对决模式，卖给备考学生",
+   "category": "教育学习",
+   "founder": "Amandine De Wilde 和 Nils Lopez Martin",
+   "team_size": 2,
+   "pricing": "免费版每月给积分；月付9.99美元、年付34.99美元，积分包50个3.99美元、100个8.99美元、200个12.99美元",
+   "revenue_monthly_usd": 10846,
+   "revenue_label": "MRR 10846美元（近30天到账20178美元，累计约19.2万美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR直接读取其RevenueCat支付记录（2026年12月7日同步），利润率60%为创始人自填未核验",
+   "subscribers": 2070,
+   "acquisition": [
+    "TikTok短视频",
+    "本地媒体报道"
+   ],
+   "replicability": 3,
+   "replicability_note": "用户自带原料的加工模式可抄，但学生客单价低、季节性强、应用商店同类扎堆，冷启动期长",
+   "moat": "把复习卡一个动作做深，同一份卡衍生读、听、测、比四种用法反复变现",
+   "risks": [
+    "收入随校历走，最高月是最低月的4倍多，暑假单月跌到4677美元",
+    "客单价低，攒到2070个付费订阅才月入过万",
+    "模型成本随用量涨，积分定价算错一档就亏钱；滑向代写作业有学业诚信风险"
+   ],
+   "lessons": [
+    "选用户自带原料的场景：不养内容也不养供给端，只做加工，成本结构立刻变轻",
+    "一次加工做成多次消费：同一份材料产出四种用法，用户才留得下来",
+    "年付定价是对冲季节性的现金流保险，积分制把模型成本和收入绑在一起"
+   ],
+   "website": "https://studizy.com",
+   "sources": [
+    "https://studizy.com"
+   ]
+  },
+  {
+   "name": "Superpower ChatGPT",
+   "slug": "superpower-chatgpt",
+   "date": "2026-12-23",
+   "title": "免费9个月攒下42万下载：Superpower ChatGPT一个人靠给ChatGPT补文件夹月入五位数美元",
+   "one_liner": "给ChatGPT补文件夹、搜索、导出、提示词管理等工作台功能的浏览器插件，卖给ChatGPT重度用户，并衍生出AI邮件日报",
+   "category": "效率办公",
+   "founder": "Saeed Ezzati",
+   "team_size": 1,
+   "pricing": "免费版核心功能有上限（如文件夹最多5个）；Pro版年付折合每月10美元、月付15美元解除全部上限",
+   "revenue_monthly_usd": 10000,
+   "revenue_label": "月收入五位数美元（Indie Hackers标注每月超过1万美元，无公开精确MRR）",
+   "revenue_type": "月收入",
+   "verification": "创始人自述",
+   "verification_note": "42万多次下载、每周15万多活跃、35万日报订阅和月收入均为创始人自述，Indie Hackers页面标注月入超过1万美元",
+   "subscribers": null,
+   "acquisition": [
+    "Chrome应用商店",
+    "Product Hunt",
+    "Reddit",
+    "X",
+    "免费9个月换分发与信任",
+    "插件与AI日报互相导流"
+   ],
+   "replicability": 3,
+   "replicability_note": "插件本身两三天可做，但吃的是大平台刚诞生时的粗糙期窗口，且寄生式产品维护成本不低",
+   "moat": "更深的工作流、用户习惯，以及同一批用户养出的35万订阅AI日报第二条收入线",
+   "risks": [
+    "OpenAI把文件夹、搜索、导出做进原生ChatGPT会压缩其核心价值",
+    "对方一改版就得跟着修，全公司一个人、所有事压在专注力上",
+    "订阅与日报赞助占比不明，赞助受AI行业热度影响大"
+   ],
+   "lessons": [
+    "先做自己每天用的东西，天天在忍的小别扭就是产品机会",
+    "免费要想清楚换什么：用9个月免费换分发、反馈和信任，但变现路径（重度用户订阅加日报赞助）先想好",
+    "分发和产品一起做，插件带日报读者、日报带插件用户；寄生式产品用最简单的技术栈以便快速适配对方改版"
+   ],
+   "website": "https://spchatgpt.com",
+   "sources": [
+    "https://spchatgpt.com"
+   ]
+  },
+  {
+   "name": "My AskAI",
+   "slug": "my-askai",
+   "date": "2026-12-24",
+   "title": "2个人月入4万美元：My AskAI砍掉一半功能后，AI客服反而卖爆了",
+   "one_liner": "钻进企业已在用的Intercom、Zendesk等客服系统里替企业回客服工单的AI客服智能体，卖给有工单量的企业",
+   "category": "AI客服与获客",
+   "founder": "Alex Rainey 和 Mike Heap",
+   "team_size": 2,
+   "pricing": "Pro版每月199美元含约1000张工单、超量每张约0.12美元；Scale版每月499美元含约2000张；企业版每月999美元起，30天免费试用不用绑卡",
+   "revenue_monthly_usd": 40000,
+   "revenue_label": "月入约4万美元（年化收入约50万美元）",
+   "revenue_type": "月收入",
+   "verification": "混合",
+   "verification_note": "月入约4万美元、毛利率约82%为创始人Indie Hackers访谈自述无第三方审计，Bubble官方案例曾出现其月入2.5万美元阶段可印证量级",
+   "subscribers": null,
+   "acquisition": [
+    "Google搜索与SEO",
+    "竞品对比话术蹭大厂搜索流量",
+    "一对一入驻通话"
+   ],
+   "replicability": 3,
+   "replicability_note": "三周无代码版可复制，难在找到客户愿意每月掏几百美元的具体场景并忍住不往宽里做",
+   "moat": "价格和专注，嵌入客户已付费的客服系统、无需迁移，文中自评这两样都不是永久的",
+   "risks": [
+    "大厂自己的AI客服功能（如Intercom的Fin）一直在降价逼近",
+    "平台政策一变，小工具生存空间会被挤压",
+    "定位一旦再变宽会重蹈月入1万美元停滞的覆辙"
+   ],
+   "lessons": [
+    "收窄比扩张值钱：从什么都能聊砍到只做客服，6个月收入从1万翻到4万美元",
+    "寄生在巨头生态里：钻进客户已经付费的系统干活，不要求客户换系统",
+    "按省下的人力定价（按工单量收费），入驻做细把流失率从9%降到3%"
+   ],
+   "website": "https://myaskai.com",
+   "sources": [
+    "https://myaskai.com"
+   ]
+  },
+  {
+   "name": "Subscribr",
+   "slug": "subscribr",
+   "date": "2026-12-25",
+   "title": "产品还没做出来先收2万美元：Subscribr靠给YouTube写脚本月入3万美元",
+   "one_liner": "按频道声音和留存逻辑帮YouTube创作者找选题、写长视频脚本并生成封面与成片，卖给靠频道吃饭、每周必须更新的创作者",
+   "category": "内容创作",
+   "founder": "Gil Hildebrand",
+   "team_size": null,
+   "pricing": "免费版只给选题研究和项目管理；付费档每月99、249、499美元三档，生成脚本从99美元档起",
+   "revenue_monthly_usd": 30000,
+   "revenue_label": "平时订阅收入约每月3万美元（过去一年销售额超过70万美元，单月6.2万美元含AppSumo终身授权大促不作纯订阅口径）",
+   "revenue_type": "月收入",
+   "verification": "创始人自述",
+   "verification_note": "Starter Story与2025年8月Indie Hackers访谈中创始人自述，文中明确没有第三方审计",
+   "subscribers": null,
+   "acquisition": [
+    "程序化SEO页面（每月3万多次访问）",
+    "1000多人邮件列表预售",
+    "X与社交媒体口碑",
+    "每月约2000美元广告",
+    "AppSumo终身授权大促"
+   ],
+   "replicability": 2,
+   "replicability_note": "创始人是做过千万美元收入公司的老手，预售靠几个月混圈子攒下的信任和1000人邮件列表，普通人跳过前两步挂预售链接大概率卖不动",
+   "moat": "频道数据和12步脚本工作流深度（研究、钩子、留存设计、口吻匹配）",
+   "risks": [
+    "终身授权用户不再付费却终身消耗模型成本，重度用户越用账单越疼",
+    "YouTube改规则直接冲击",
+    "通用大模型把脚本能力做进自家产品会挤压其价值"
+   ],
+   "lessons": [
+    "先证明有人愿意掏钱再写代码：50份终身授权2到3天售罄收2万美元，60天做不出来全额退款",
+    "预售卖得动是因为信任和需求先存在：先混进圈子、攒1000个能直接对话的人再开口卖",
+    "选客户比选模型重要：卖给靠频道吃饭的人就能收99美元起，程序化SEO接长尾搜索流量"
+   ],
+   "website": "https://subscribr.ai",
+   "sources": [
+    "https://subscribr.ai"
+   ]
+  },
+  {
+   "name": "CutAI",
+   "slug": "cutai",
+   "date": "2026-12-26",
+   "title": "19岁做第一个App，3个月月入60万美元：CutAI只替带货博主剪掉废话",
+   "one_liner": "iPhone AI视频编辑器，自动删停顿/重说/填充词并配字幕，卖给TikTok Shop带货博主和UGC创作者",
+   "category": "内容创作",
+   "founder": "Keoni Thornhill（技术合伙人Isaac Sahyoun）",
+   "team_size": 2,
+   "pricing": "Starter每月19.99美元/100次AI剪辑，Pro每月49.99美元/300次，Ultimate每月89.99美元不限次，另有约700美元年付档",
+   "revenue_monthly_usd": 600000,
+   "revenue_label": "月经常性收入约60万美元（访谈时RevenueCat与Stripe两后台合计56万到60万美元上下）",
+   "revenue_type": "MRR",
+   "verification": "创始人自述",
+   "verification_note": "Starter Story访谈中创始人当场打开后台自述，无第三方支付验证，两后台口径在不同转述里略有出入",
+   "subscribers": null,
+   "acquisition": [
+    "创作者金字塔（圈内朋友同日发+小博主演示）",
+    "TikTok Spark Ads加投",
+    "带货博主社群送试用+分销佣金"
+   ],
+   "replicability": 2,
+   "replicability_note": "功能易复制，但需要带货圈子人脉、广告预算和TikTok生态红利，普通开发者难同等复制",
+   "moat": "在带货博主小圈子里的名气、关系和分发，用户本身天天发视频、天然生产广告素材",
+   "risks": [
+    "收入数字全为创始人自述、未经第三方验证",
+    "功能容易被抄，巨头把自动粗剪做成免费标配即受压",
+    "收入高度依赖TikTok生态和广告投放，平台规则变化影响大"
+   ],
+   "lessons": [
+    "先在自己真混过的圈子里找痛点，创始人自己就是客户",
+    "定价按用户省下的时间/赚到的钱定，不按工具成本定",
+    "选用户会顺手帮你传播的产品结构，省广告费"
+   ],
+   "website": "https://usecutai.com/",
+   "sources": []
+  },
+  {
+   "name": "Vsub",
+   "slug": "vsub",
+   "date": "2026-12-27",
+   "title": "一个人月入3万美元却挂牌50万出售：Vsub靠AI无脸视频翻身，收款通道先倒了",
+   "one_liner": "把脚本自动拆场景、配音、配图、上字幕批量做成无脸频道视频，卖给YouTube/TikTok无脸频道创作者",
+   "category": "内容创作",
+   "founder": "Ethan Nguyen",
+   "team_size": 1,
+   "pricing": "长视频每月99/199/499美元（约81/193/616分钟），短视频29美元起，付3个月打七五折，联盟推广终身分30%",
+   "revenue_monthly_usd": 30469,
+   "revenue_label": "2026年11月月收入30469美元（12月中旬验证MRR约1.06万美元，近30天到账约2.57万美元，累计验证收入约30万美元）",
+   "revenue_type": "月收入",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR直接读取支付服务商Lemon Squeezy接口验证，非创始人截图",
+   "subscribers": null,
+   "acquisition": [
+    "YouTube",
+    "联盟分佣（终身30%）"
+   ],
+   "replicability": 3,
+   "replicability_note": "流水线可用现成模型拼装，但无脸视频赛道同质化、平台政策和收款通道都是硬门槛",
+   "moat": "模板化画风与无脸频道品类标配契合，官网直接展示正在火的细分赛道替用户选品",
+   "risks": [
+    "收款通道Lemon Squeezy将于2027年3月31日停止处理支付，创始人已挂牌出售要价50万美元",
+    "无脸视频同质化严重，平台对批量AI内容政策可能收紧",
+    "模板画风过时则工具价值跟随下降"
+   ],
+   "lessons": [
+    "卖产能不卖功能，客户为多发视频付费",
+    "定价跟客户收益走，入门档从29涨到99美元后收入反而爆发",
+    "基础设施留后路，收款等单点故障能逼停好生意"
+   ],
+   "website": "https://vsub.io/",
+   "sources": []
+  },
+  {
+   "name": "Rakazo",
+   "slug": "rakazo",
+   "date": "2026-12-28",
+   "title": "代码全免费，55天月入1万美元：Rakazo只卖AI员工的工位电脑",
+   "one_liner": "给每个AI机器人分岗位并配一台云端电脑长期值班干活（邮件/销售/招聘/对账等），卖给不想自维护服务器的个人与小团队",
+   "category": "效率办公",
+   "founder": "Elie Steinbock",
+   "team_size": 1,
+   "pricing": "自部署免费开源（Apache-2.0）；托管版Standard每月20美元、Pro 50美元、Max 100美元、Ultra 200美元，年付八折，7天试用；团队专属托管每月300美元、代运营每月1000美元起",
+   "revenue_monthly_usd": 10041,
+   "revenue_label": "月经常性收入10041美元（2026年12月22日，500个付费订阅，55天内从120美元涨至此）",
+   "revenue_type": "MRR",
+   "verification": "创始人自述",
+   "verification_note": "创始人自述后台数字，Indie Hackers转述，未接支付平台做第三方验证，也不是利润",
+   "subscribers": 500,
+   "acquisition": [
+    "开源获客（GitHub 1.3万星）",
+    "X和YouTube公开开发",
+    "Product Hunt当日第一"
+   ],
+   "replicability": 2,
+   "replicability_note": "智能体运行环境（浏览器/终端/定时/记忆）工程量大，且需既有开源社区信任与流量",
+   "moat": "开源社区的信任和灵活性，收费点卡在稀缺的不下班云端工位电脑上",
+   "risks": [
+    "收入创始人自述未经支付验证，年付留存未经历时间检验",
+    "托管电脑是硬云成本，用量越猛毛利越受压",
+    "大厂可能把同类能力塞进自家订阅"
+   ],
+   "lessons": [
+    "免费给方法、收费给省事，替用户包掉部署维护等最烦的一步",
+    "岗位化而非万能助手，岗位越具体越容易算清值不值",
+    "先低价验证有人愿为托管付费，需求跑出后再涨价"
+   ],
+   "website": "https://rakazo.com/",
+   "sources": []
+  },
+  {
+   "name": "Deeplead",
+   "slug": "deeplead",
+   "date": "2026-12-29",
+   "title": "只贴一个网址，1038个客户每月付37美元：Deeplead一个人把AI获客做到月入4万美元",
+   "one_liner": "贴一个公司网址就自动找匹配客户、核实联系人、AI写个性化开发信并多渠道发送，卖给做B2B销售的创业公司、本地商家和销售团队",
+   "category": "AI客服与获客",
+   "founder": "Julian M. Wagner",
+   "team_size": 1,
+   "pricing": "单一套餐每月37美元含2000积分（约1000封个性化邮件），3天免费试用需绑卡，积分加购5000个100美元，代运营高阶服务未公开标价",
+   "revenue_monthly_usd": 39978,
+   "revenue_label": "月经常性收入39978美元（2026年12月16日同步，1038个付费订阅，近30天实际收到49368美元，累计140354美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR直接读取其Stripe账户数据",
+   "subscribers": 1038,
+   "acquisition": [
+    "SEO",
+    "自助试用转化"
+   ],
+   "replicability": 3,
+   "replicability_note": "链路可拼装但数据、邮箱验证、预热发送等脏活累活多，冷邮件送达与平台规则是命门",
+   "moat": "把找客户、验邮箱、写信、预热邮箱、发送整条链打包成一个网址输入框，决策成本极低",
+   "risks": [
+    "冷邮件送达率和邮箱/LinkedIn/Instagram平台规则一变经济模型可能改写",
+    "爆发仅两个月，1038个订阅续费率待验证",
+    "一人运营，风险全压在创始人身上"
+   ],
+   "lessons": [
+    "先在窄人群里把链路跑通（前身只服务营销机构磨了三年）",
+    "增长卡住先想人群太窄而非功能太少，放宽买家后收入两个月翻七倍",
+    "定价简单到只有一个套餐，转化反而高"
+   ],
+   "website": "https://www.deeplead.io",
+   "sources": []
+  },
+  {
+   "name": "Visualizee",
+   "slug": "visualizee",
+   "date": "2026-12-30",
+   "title": "两年每月只赚150美元，砍掉最强功能后月入近9000：Visualizee一个人副业做AI渲染",
+   "one_liner": "上传草图/模型截图/房间照片、用大白话描述改动即出一分钟照片级效果图且保持户型结构，卖给建筑师和室内设计师",
+   "category": "垂直行业",
+   "founder": "Piotr Obidowski",
+   "team_size": 1,
+   "pricing": "免费版带水印试渲染；Hobby每月20美元约60张图，Pro每月40美元约160张支持4K/视频/3D，Max每月80美元约400张，年付便宜25%",
+   "revenue_monthly_usd": 6624,
+   "revenue_label": "月经常性收入6624美元（12月27日同步，252个活跃订阅，近30天收入8834美元，今年4月峰值单月9929美元，累计约11万美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR直接连接其Stripe收款账户读数据",
+   "subscribers": 252,
+   "acquisition": [],
+   "replicability": 4,
+   "replicability_note": "不自训模型、调用第三方GPU拼装单点工具即可，难在选准图就是钱的垂直人群并熬过冷启动",
+   "moat": "保持户型/比例/门窗/相机角度只改点名内容，贴合设计师拿图签单的刚需",
+   "risks": [
+    "收入已从4月高点回落，MRR下行",
+    "大模型厂商和设计软件巨头随时下场，通用生图在补保持结构能力",
+    "252个订阅体量小，护城河不深"
+   ],
+   "lessons": [
+    "砍掉专业节点编辑器换聊天式体验，摩擦才是转化杀手",
+    "按客户项目量而非AI高级程度定价",
+    "不碰重资产（不训模型），只做离用户最近的体验层"
+   ],
+   "website": "https://visualizee.ai",
+   "sources": []
+  },
+  {
+   "name": "Leadmore AI",
+   "slug": "leadmore-ai",
+   "date": "2026-12-31",
+   "title": "失败产品引来流量，他把Reddit获客做成月入3万美元：Leadmore AI",
+   "one_liner": "替SaaS和电商团队在Reddit找高意向讨论帖、AI起草回复并经托管账号按规则发布获客，卖给想跑Reddit渠道的小团队",
+   "category": "AI客服与获客",
+   "founder": "Richard Wang",
+   "team_size": null,
+   "pricing": "不卖强制订阅、按动作付费：一条评论约4美元、一条帖子约7美元，首次9.9美元体验包，未用点数可退款，发布10分钟内被删不收费",
+   "revenue_monthly_usd": 30000,
+   "revenue_label": "月收入超过3万美元（创始人自述，官网后续更高年化收入同为自报口径）",
+   "revenue_type": "月收入",
+   "verification": "创始人自述",
+   "verification_note": "Indie Hackers访谈创始人自述，无第三方支付数据验证",
+   "subscribers": null,
+   "acquisition": [
+    "Reddit等平台发内容讲行业经验",
+    "一对一聊用户",
+    "私密社群"
+   ],
+   "replicability": 2,
+   "replicability_note": "依赖托管高权重账号资源和对各子版块规则的经验，天然踩平台反垃圾规则边缘",
+   "moat": "把摸索几个月才能学会的Reddit获客经验（社区容忍度/规则/案例）打包成服务",
+   "risks": [
+    "托管账号代发踩Reddit反垃圾规则边缘，平台收紧则账号内容被处理",
+    "生意建在单一平台规则缝隙里",
+    "收入无第三方支付验证"
+   ],
+   "lessons": [
+    "从我已经在免费帮别人做什么出发选题，朋友主动询问是最便宜的需求验证",
+    "先聊50到100个潜在用户再做最小版本，功能宁少勿多",
+    "按动作付费把效果风险揽到自己身上，降低首次付费门槛"
+   ],
+   "website": "https://leadmore.ai",
+   "sources": []
+  },
+  {
+   "name": "Mono",
+   "slug": "mono",
+   "date": "2027-01-01",
+   "title": "一个人卖20美元打包所有大模型，421个订阅月入1.18万美元：Mono把成本账算透了",
+   "one_liner": "一个聊天框聚合多家大模型并按任务自动路由选模型，卖给不想交多份订阅、也不想自己选模型的用户（尤其重隐私的欧洲用户）",
+   "category": "AI工具",
+   "founder": "Jonas Kamber",
+   "team_size": 1,
+   "pricing": "基础版每月20美元，Pro每月34美元，Max每月96美元，年付便宜一些；无免费版和30天试用，只给10条免费消息",
+   "revenue_monthly_usd": 11846,
+   "revenue_label": "月经常性收入11846美元（2026年12月9日，421个活跃订阅，累计收入102439美元，9月峰值15566美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR直接读取其Stripe收款记录；成本表等为创始人LinkedIn自述、未经审计",
+   "subscribers": 421,
+   "acquisition": [
+    "LinkedIn每天公开写产品决策/成本拆解/收入里程碑",
+    "用户邀请好友双方各得两周免费的推荐机制"
+   ],
+   "replicability": 4,
+   "replicability_note": "聚合加自动路由技术门槛低，真正的门槛是把每用户API成本和试用成本算清并守住毛利",
+   "moat": "欧洲用户隐私信任（匿名化打码）、跨模型记忆的迁移成本、每天公开写账本攒下的人气",
+   "risks": [
+    "大厂可把多模型打包做进自家产品",
+    "模型厂商涨价或改政策只能跟随",
+    "421个订阅体量小，流失率一抖收入就晃"
+   ],
+   "lessons": [
+    "系统替用户做决定（自动路由既是体验设计也是成本设计）",
+    "试用按成本定不按惯例定，10条消息试用成本约0.91美元",
+    "公开算账本身就是最好的广告，付费广告转化远低于内容与推荐"
+   ],
+   "website": "https://mono.chat",
+   "sources": []
+  }
+ ]
+}
