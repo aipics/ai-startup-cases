@@ -1,18 +1,18 @@
 # AI Startup Cases · AI 创业案例库
 
-> A daily-updated catalog of 21 real AI products making money — monthly revenue, verification level (payment-verified vs founder-claimed), team size, pricing, acquisition channels, risks and replicable playbooks.
+> A daily-updated catalog of 22 real AI products making money — monthly revenue, verification level (payment-verified vs founder-claimed), team size, pricing, acquisition channels, risks and replicable playbooks.
 >
-> 每日更新的 AI 创业案例库：21 个真实在赚钱的 AI 产品，逐条标注月收入、验证等级（支付验证/创始人自述分开标）、团队人数、定价、获客渠道、风险与可复用打法。
+> 每日更新的 AI 创业案例库：22 个真实在赚钱的 AI 产品，逐条标注月收入、验证等级（支付验证/创始人自述分开标）、团队人数、定价、获客渠道、风险与可复用打法。
 
 **Live catalog: https://cases.sigclab.com/**
 Blog: https://blog.sigclab.com/ · Free AI quotas: https://freeai.yandongli.eu.org/
 
 ## What's inside
 
-- **21 cases** (updated 2027-01-01): 13 payment-verified, 7 founder-claimed, 1 mixed
-- **14 solo-founder projects**; 5 rated highly replicable (score ≥ 4/5)
+- **22 cases** (updated 2027-01-02): 14 payment-verified, 7 founder-claimed, 1 mixed
+- **15 solo-founder projects**; 5 rated highly replicable (score ≥ 4/5)
 - **Median monthly revenue: $30,000**
-- By category: 内容创作 7 · AI客服与获客 4 · 垂直行业 3 · 效率办公 3 · 教育学习 2 · AI工具 2
+- By category: 内容创作 8 · AI客服与获客 4 · 垂直行业 3 · 效率办公 3 · 教育学习 2 · AI工具 2
 - Each case: one-liner, founder, team size, pricing, monthly revenue with original caliber, verification level & note, subscribers, acquisition channels, moat, risks, lessons, website, sources
 
 ## Data files

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01",
+ "generated_at": "2027-01-02",
  "site": "https://cases.sigclab.com",
  "cases": [
   {
@@ -797,6 +797,44 @@
     "公开算账本身就是最好的广告，付费广告转化远低于内容与推荐"
    ],
    "website": "https://mono.chat",
+   "sources": []
+  },
+  {
+   "name": "Postiz",
+   "slug": "postiz",
+   "date": "2027-01-02",
+   "title": "代码全免费，16789个订阅月入57.5万美元：Postiz只卖AI Agent的发帖通道",
+   "one_liner": "代码全开源的社交媒体排程工具，云托管收费，并把 MCP、CLI 和 API 做成 AI Agent 可直接调用的发帖通道",
+   "category": "内容创作",
+   "founder": "Nevo David",
+   "team_size": 1,
+   "pricing": "自部署免费；云托管标准版29美元/月连5个渠道，团队版39美元/月连10个，专业版49美元/月连30个，旗舰版99美元/月连100个，年付约便宜两成，帖子数不限、带7天试用",
+   "revenue_monthly_usd": 575077,
+   "revenue_label": "月经常性收入575077美元（TrustMRR 2026年12月23日同步，活跃订阅16789个，最近30天实际收623684美元，累计收入2688844美元）",
+   "revenue_type": "MRR",
+   "verification": "支付验证",
+   "verification_note": "TrustMRR通过只读接口直接读其Stripe账户；利润率超过80%为创始人自述、无账目支撑，收入不等于利润",
+   "subscribers": 16789,
+   "acquisition": [
+    "开源攒GitHub星标、搜索排名与社区信任（Reddit r/selfhosted发帖与更新日志）",
+    "官方n8n节点与强化API，服务自动化批量生成内容的人",
+    "冷启动社区推广，联盟分成终身30%",
+    "MCP/CLI/API让AI Agent直接操作，成为Agent工作流的标准零件"
+   ],
+   "replicability": 3,
+   "replicability_note": "开源免费加托管收费的打法可借鉴，但要接30多个平台接口并过各平台开发者审核，渠道覆盖与品牌信任需要熬时间",
+   "moat": "托管体验、30多个渠道覆盖与开源社区品牌；代码全公开，护城河不在代码本身",
+   "risks": [
+    "依赖各大社交平台官方接口，平台改规则、收紧审核就得跟着改",
+    "营销类工具客户说停就停，取消订阅毫无损失",
+    "代码全公开，别人可自建甚至转售"
+   ],
+   "lessons": [
+    "免费的东西负责获客，收费的东西必须卖给另一批人：开源吸引开发者，掏钱的是不想运维的运营者、自动化流水线用户和给Agent配工具的人",
+    "接口即产品：把MCP、API、CLI做顺，先进Agent的工具箱",
+    "代码白送、省事收费：卖的不是代码，是不用自己维护"
+   ],
+   "website": "https://postiz.com/",
    "sources": []
   }
  ]
